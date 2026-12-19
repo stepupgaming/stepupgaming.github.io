@@ -31,7 +31,7 @@
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <script>document.documentElement.classList.add('js');</script>
   <noscript><style>.video-toggle, .copy-email { display: none; }</style></noscript>
 
@@ -246,6 +246,36 @@
           </div>
         </article>
 
+        <article class="project-featured reveal" aria-labelledby="project-nosedive">
+          <div class="project-featured-copy">
+            <p class="project-kicker"><span>02</span> Voice control</p>
+            <h3 id="project-nosedive">Nosedive</h3>
+            <p class="project-tagline">Talk to your PC and it does what you said.</p>
+            <p class="project-body">Hold a key, say what you want, let go. Qwen4-35B-A3B hears your voice directly, through the front end of Qwen3-Omni and a small adapter I trained, so there is no speech-to-text step to wait for. It opens apps, moves windows, types, clicks, and looks at the screen when you ask about something on it. The model runs on your own graphics card.</p>
+
+            <ul class="facts">
+              <li><strong>~0.5 s</strong><span>speech to action</span></li>
+              <li><strong>99/117</strong><span>test commands right</span></li>
+              <li><strong>16 GB</strong><span>RTX 50 card needed</span></li>
+            </ul>
+
+            <div class="project-footer">
+              <a class="text-link" href="https://github.com/stepupgaming/nosedive" target="_blank" rel="noopener">View source <span aria-hidden="true">&#8599;</span></a>
+              <a class="text-link" href="https://github.com/stepupgaming/nosedive/releases" target="_blank" rel="noopener">Download <span aria-hidden="true">&#8599;</span></a>
+              <span class="pill">Windows 11</span>
+            </div>
+          </div>
+
+          <div class="project-featured-visual">
+            <figure class="agent-demo">
+              <video class="agent-video demo-video" controls playsinline preload="none" poster="assets/nosedive-demo-poster.jpg" aria-label="A 33-second demo of Nosedive with sound. A voice asks for the calculator and the weather in Tokyo, asks which day is the warmest, has a sentence typed into Google Translate and corrects it halfway, then closes everything.">
+                <source src="assets/nosedive-demo-1920.mp4" type="video/mp4" data-small="assets/nosedive-demo-1120.mp4">
+              </video>
+              <figcaption>Filmed in real time on an RTX 5060 Ti 16 GB. Has sound.</figcaption>
+            </figure>
+          </div>
+        </article>
+
         <div class="project-grid">
           <article class="project-card span-7 reveal" aria-labelledby="project-pockettts">
             <div class="project-media project-media--ink">
@@ -261,7 +291,7 @@
               <span class="media-badge">128 stars</span>
             </div>
             <div class="project-card-body">
-              <p class="project-kicker"><span>02</span> Model port</p>
+              <p class="project-kicker"><span>03</span> Model port</p>
               <h3 id="project-pockettts">Pocket TTS in Rust</h3>
               <p class="project-tagline">The first Rust port of Kyutai&rsquo;s Pocket TTS.</p>
               <p class="project-body">I rewrote Kyutai&rsquo;s Python text-to-speech model in Rust on Candle. It ships as one binary with streaming output, int8 weights, an OpenAI-compatible HTTP API, a React web UI, Python bindings and a WASM build for the browser. About 3&times; real time on CPU and 6&times; on Metal.</p>
@@ -279,7 +309,7 @@
 
           <article class="project-card span-5 reveal" aria-labelledby="project-ports">
             <div class="project-card-body">
-              <p class="project-kicker"><span>03</span> More ports</p>
+              <p class="project-kicker"><span>04</span> More ports</p>
               <h3 id="project-ports">PyTorch to Rust, repeatedly</h3>
               <p class="project-tagline">Speech, TTS and tooling for porting itself.</p>
               <ul class="ports-list">
@@ -309,7 +339,7 @@
               <span class="media-badge">App screenshot</span>
             </div>
             <div class="project-card-body">
-              <p class="project-kicker"><span>04</span> AI product</p>
+              <p class="project-kicker"><span>05</span> AI product</p>
               <h3 id="project-thumbforge">ThumbForge</h3>
               <p class="project-tagline">A local-first thumbnail studio for Qwen-Image.</p>
               <p class="project-body">Runs Qwen-Image-2.1 on your own ComfyUI. A brief becomes a storyboard of layouts, then drafts, then a feed check that scores contrast, focal point and phone-size legibility before an export that stays under YouTube&rsquo;s 2 MB limit.</p>
@@ -332,7 +362,7 @@
               <span class="media-badge">Live site</span>
             </div>
             <div class="project-card-body">
-              <p class="project-kicker"><span>05</span> Web product</p>
+              <p class="project-kicker"><span>06</span> Web product</p>
               <h3 id="project-nofacetube">NoFaceTube</h3>
               <p class="project-tagline">A reference site for faceless video, built to be cited.</p>
               <p class="project-body">An editorial site with a public quality rubric, a dated tracker of platform rules, and niche guides. Astro content collections, React islands, and a Cloudflare Worker for forms and access.</p>
@@ -354,7 +384,7 @@
               <span class="media-badge">Live demo</span>
             </div>
             <div class="project-card-body">
-              <p class="project-kicker"><span>06</span> Video tool</p>
+              <p class="project-kicker"><span>07</span> Video tool</p>
               <h3 id="project-clipfactory">ClipFactory</h3>
               <p class="project-tagline">Long footage in. Vertical clips out. Locally.</p>
               <p class="project-body">Transcript-first selection, multi-beat FFmpeg rendering, and deterministic QA gates. The public demo shows the selection flow in the browser, with no upload and no backend.</p>
@@ -376,7 +406,7 @@
               <span class="media-badge">Live site</span>
             </div>
             <div class="project-card-body">
-              <p class="project-kicker"><span>07</span> Studio</p>
+              <p class="project-kicker"><span>08</span> Studio</p>
               <h3 id="project-stepup">Step Up Gaming</h3>
               <p class="project-tagline">The name on my GitHub, and the studio I run as software.</p>
               <p class="project-body">StepUpAI runs the game studio, marketplace and publishing label behind Step Up Gaming. I built the site, the content pipeline and the internal tools that keep it running without a team.</p>
@@ -499,6 +529,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=10" defer></script>
+  <script src="main.js?v=11" defer></script>
 </body>
 </html>

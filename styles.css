@@ -2106,3 +2106,11 @@ html.js .project-grid .reveal:nth-child(4) {
 .timeline.is-scrubbing .timeline-head {
   transition: none;
 }
+
+.project-featured + .project-featured {
+  margin-top: 20px;
+}
+
+.project-featured-visual .agent-demo:only-child {
+  margin-top: 0;
+}

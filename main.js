@@ -330,7 +330,7 @@
     });
   }
 
-  var agentVideo = document.querySelector(".agent-video");
+  var agentVideo = document.querySelector(".agent-video:not(.demo-video)");
   if (agentVideo) {
     if (prefersReducedMotion.matches || !("IntersectionObserver" in window)) {
       agentVideo.controls = true;
